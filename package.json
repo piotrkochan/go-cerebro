@@ -27,6 +27,11 @@
   "bugs": {
     "url": "https://github.com/piotrkochan/go-cerebro/issues"
   },
+  "overrides": {
+    "@hey-api/shared": {
+      "cross-spawn": "7.1.2"
+    }
+  },
   "devDependencies": {
     "@hey-api/openapi-ts": "0.99.0",
     "@tailwindcss/vite": "^4.3.5",

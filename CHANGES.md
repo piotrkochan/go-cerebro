@@ -1,5 +1,10 @@
 # Cerebro Releases
 
+## v0.15.2
+
+### Security
+- Updated the transitive `cross-spawn` development dependency to 7.1.2 to fix command and argument injection vulnerabilities on Windows.
+
 ## v0.15.1
 
 
