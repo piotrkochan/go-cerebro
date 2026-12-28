@@ -36,25 +36,25 @@
     "@hey-api/openapi-ts": "0.99.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@typescript/native": "npm:typescript@7.0.2",
-    "@vitejs/plugin-react": "6.3.1",
+    "@vitejs/plugin-react": "6.4.0",
     "tailwindcss": "^4.3.1",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vite": "8.4.2"
+    "vite": "8.4.6"
   },
   "dependencies": {
     "@codemirror/lang-json": "^6.0.2",
     "@codemirror/language": "^6.13.1",
-    "@codemirror/view": "^6.44.3",
+    "@codemirror/view": "^6.44.5",
     "@lezer/highlight": "^1.2.5",
     "@tanstack/react-form": "^1.33.6",
     "@tanstack/react-pacer": "^0.24.1",
-    "@tanstack/react-router": "^1.171.0",
+    "@tanstack/react-router": "^1.172.1",
     "@tanstack/react-store": "^0.11.4",
-    "@uiw/react-codemirror": "^4.25.14",
-    "lucide-react": "^1.89.0",
+    "@uiw/react-codemirror": "^4.25.15",
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   }
